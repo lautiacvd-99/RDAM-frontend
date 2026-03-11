@@ -1,0 +1,4 @@
+/* Base */
+@import "./styles/poc.css";
+body { font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif; }
+a { color: inherit; }
