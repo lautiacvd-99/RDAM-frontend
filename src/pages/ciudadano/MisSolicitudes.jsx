@@ -72,6 +72,7 @@ export function MisSolicitudes() {
                 <tr>
                   <th>ID</th>
                   <th>CUIL</th>
+                  <th>Email</th>
                   <th>Ciudad</th>
                   <th>Estado</th>
                   <th>Fecha Creación</th>
@@ -82,6 +83,7 @@ export function MisSolicitudes() {
                   <tr key={s.id} onClick={() => navigate(`/ciudadano/solicitudes/${s.id}`)}>
                     <td>{s.id}</td>
                     <td>{s.cuil}</td>
+                    <td>{s.email_ciudadano}</td>
                     <td>{s.ciudad}</td>
                     <td><span className={badgeClass(s.estado)}>{s.estado}</span></td>
                     <td>{formatISO(s.fecha_creacion)}</td>
